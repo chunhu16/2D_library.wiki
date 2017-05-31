@@ -13,6 +13,7 @@ TODO LIST :
 
 - Ajout de décors : objets qui trainent devant les livres, certains livres de face devant les autres… (merlène)
 https://commons.wikimedia.org/wiki/File:Picframe.svg
+https://pixabay.com/en/cactus-pot-plant-spikes-thorn-30213/
 
 - Code QR qui permet de voir les résumés, etc. (?)
 
