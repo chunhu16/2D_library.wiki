@@ -1,5 +1,4 @@
 * -> gérer les exceptions
-* -> renommer pour avoir des classe explicites
 * -> faire les javadocs
 * -> utiliser bibliothèque  pour écrire dans le .csv et les xml
 * -> regler le bug du penchage des livres
