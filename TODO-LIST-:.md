@@ -1,7 +1,3 @@
-/////////////////////////////!\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
-
-TODO LIST :
-
 * -> gérer les exceptions
 * -> renommer pour avoir des classe explicites
 * -> faire les javadocs
