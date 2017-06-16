@@ -6,3 +6,9 @@
 * -> ajout de scroll sur les écrans
 * -> écrire les tests unitaires
 * -> gérer les erreurs de saisie dans les formulaires ?
+
+* version finale sur la master dimanche à 23h59
+
+PRESENTATION
+* Architecture
+* diapos
